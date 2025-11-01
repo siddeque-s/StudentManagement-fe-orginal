@@ -1,0 +1,159 @@
+.megaparent{
+  background: linear-gradient(135deg, #141e30, #243b55);
+  color: #f8f9fa;
+  min-height: 100vh;
+  padding: 20px;
+}
+
+.addStudentPraent {
+  background-color: #1f2b3a;
+  border-radius: 15px;
+  padding: 30px;
+  margin: 20px auto;
+  max-width: 500px;
+  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.3);
+}
+
+.addStudentPraent input {
+  border: none;
+  border-radius: 10px;
+  background-color: #f8f9fa;
+  color: #212529;
+  transition: all 0.3s ease-in-out;
+}
+
+.addStudentPraent input:focus {
+  transform: scale(1.03);
+  box-shadow: 0 0 10px rgba(0, 123, 255, 0.7);
+}
+
+.assStudentBtn {
+  margin-top: 20px;
+}
+
+.assStudentBtn button {
+  background-color: #007bff;
+  border: none;
+  color: white;
+  font-weight: 600;
+  border-radius: 8px;
+  padding: 10px 25px;
+  transition: 0.3s ease;
+}
+
+.assStudentBtn button:hover {
+  background-color: #0056b3;
+  transform: scale(1.05);
+}
+
+.seeStudentParemt {
+  margin-top: 70px;
+  text-align: center;
+}
+
+.seeStudentHeading {
+  font-weight: 700;
+  margin-bottom: 25px;
+  color: #ffc107;
+}
+
+.eachStudentParent {
+  background-color: #22313f;
+  border-radius: 15px;
+  margin: 15px auto;
+  padding: 20px;
+  max-width: 600px;
+  box-shadow: 0 3px 10px rgba(0, 0, 0, 0.4);
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.eachStudentParent:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 6px 20px rgba(0, 123, 255, 0.4);
+}
+
+.eachStudentParent h3 {
+  font-size: 1.1rem;
+  margin: 8px 0;
+}
+
+.deletebtn,.edittebtn{
+  margin: 10px 5px 0 5px;
+  padding: 6px 18px;
+  border: none;
+  border-radius: 8px;
+  font-weight: 500;
+  transition: all 0.3s ease-in-out;
+}
+
+.deletebtn{
+  background-color: #dc3545;
+  color: white;
+}
+
+.deletebtn:hover {
+  background-color: #b02a37;
+}
+
+.edittebtn{
+  background-color: #28a745;
+  color: white;
+}
+
+.edittebtn:hover {
+  background-color: #1e7e34;
+}
+.megaparentModal .modal-content {
+  background-color: #1f2b3a;
+  color: #f8f9fa;
+  border-radius: 12px;
+}
+
+.modalHeader {
+  border-bottom: 1px solid #495057;
+}
+
+.modalFooter {
+  border-top: 1px solid #495057;
+}
+
+.modalTitle {
+  color: #ffc107;
+  font-weight: 700;
+}
+
+.modalBody .modalInput {
+  background-color: #f8f9fa;
+  color: #212529;
+  border-radius: 10px;
+  border: none;
+  width: 100%;
+  padding: 8px 12px;
+  margin-top: 10px;
+}
+
+.modalBody .modalInput:focus {
+  box-shadow: 0 0 8px rgba(255, 193, 7, 0.8);
+}
+
+.modalBtnClose {
+  background-color: #6c757d;
+  border-radius: 8px;
+  padding: 6px 18px;
+  transition: 0.3s ease;
+}
+
+.modalBtnClose:hover {
+  background-color: #5a6268;
+}
+
+.modalBtnSave {
+  background-color: #007bff;
+  border-radius: 8px;
+  padding: 6px 18px;
+  transition: 0.3s ease;
+}
+
+.modalBtnSave:hover {
+  background-color: #0056b3;
+}
